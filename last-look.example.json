@@ -1,0 +1,10 @@
+{
+  "private": ["Dana Reyes", "14 Orchard Lane"],
+  "mustSay": [
+    { "file": "index.html", "text": "Closed Mondays" }
+  ],
+  "skip": ["demo/"],
+  "okay": [
+    { "check": "contact", "text": "hello@", "why": "our public email address" }
+  ]
+}

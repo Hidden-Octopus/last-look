@@ -1,0 +1,37 @@
+{
+  "name": "last-look",
+  "version": "0.1.0",
+  "description": "One last look at a finished website before you publish it. Finds secret keys, private names, photo locations, practice payment links and leftover files.",
+  "type": "module",
+  "bin": {
+    "last-look": "last-look.mjs"
+  },
+  "files": [
+    "last-look.mjs",
+    "last-look.example.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hidden-Octopus/last-look.git"
+  },
+  "homepage": "https://github.com/Hidden-Octopus/last-look#readme",
+  "keywords": [
+    "website",
+    "pre-launch",
+    "secrets",
+    "static-site",
+    "exif",
+    "privacy",
+    "ai",
+    "checklist"
+  ]
+}
