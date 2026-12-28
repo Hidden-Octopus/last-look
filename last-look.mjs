@@ -263,7 +263,7 @@ function checkLinks(name, raw, site, say) {
 
 // ---- the answer ---------------------------------------------------------------------------
 export function report(found, count) {
-  const out = [`Last Look: ${count} files`];
+  const out = [`Last Look: ${count} ${count === 1 ? 'file' : 'files'}`];
   for (const kind of ['fix', 'look']) {
     const mine = found.filter(f => CHECKS[f.check][0] === kind);
     if (!mine.length) continue;
